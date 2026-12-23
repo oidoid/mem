@@ -1,5 +1,7 @@
 # ![mem](logo.png)
 
+[![Sponsor oidoid](https://img.shields.io/badge/Sponsor-oidoid-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/oidoid)
+
 Proportional and monospaced sans light pixel font family. See the
 **[demo](https://rndmem.com)** or [download the fonts](#fonts) as TTFs and
 sprite sheets. Developed in FontForge and Aseprite.
@@ -182,7 +184,7 @@ Aseprite which references the TTF files directly.
 - [creep](https://github.com/romeovs/creep)
 - [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P)
 
-## [To-Do](todo.md)
+## [To-Do](to-do.text)
 
 ### References
 
@@ -191,6 +193,9 @@ Aseprite which references the TTF files directly.
 - [FontForge Documentation](https://fontforge.github.io/en-US/documentation/)
 - [FontForge Python Scripting](https://fontforge.org/docs/scripting/python/fontforge.html)
 - [FontForge Bitmap Strikes Documentation](https://fontforge.org/docs/tutorial/editexample8.html)
+
+mem is free. If it helps you, consider
+[sponsoring oidoid](https://github.com/sponsors/oidoid).
 
 ## License
 
